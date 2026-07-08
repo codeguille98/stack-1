@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+      <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+      <title>Galletitas de la Suerte</title>
+    
+  </head>
+  <body class="container w-4/5 mx-auto">
+  <!-- Instalaremos Live Server de Ritwick Dey -->
+  <details class="mb-4 border-b border-slate-700 pb-4 font-serif text-xs italic text-orange-800">
+      <summary class="text-2xl">Galletitas de la Suerte</summary>
+      <p>Trabajaremos con un array y los métodos <code>floor</code> y <code>random</code> del objeto <code>Math</code>.
+      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/random">MDN</a>
+      </p>
+      <p>Para mostrar el mensaje en pantalla:</p>
+      <ol>
+      <li>Creamos un <a href="https://www.w3schools.com/js/js_array_methods.asp" target="_blank" rel="noopener noreferrer">array</a> de mensajes.
+          (<a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/Array" target="_blank" rel="noopener noreferrer">+</a>).</li>
+      <li>Leemos cuántos mensajes hay y lo guardamos en la constante NUM_MENSAJES</li>
+      <li>Generamos un número random entre 0 y el número de mensajes guardados en el paso 2</li>
+      <li>Mostramos el mensaje que está en la posición del número generado clicando el botón <kbd>msj</kbd></li>
+      <li>Cambiamos la <a href="https://www.w3schools.com/tags/tag_img.asp" target="_blank" rel="noopener noreferrer">imagen</a>
+          de la galletita cerrada por una galletita abierta. Recuerda:</li>
+      <p><img class="mt-2" src="../assets/cambiarAtributo-31U9F7nh.png" title="cambiar atributo a un elemento HTML"></p>
+      <li>Deshabilitamos el <a href="https://www.w3schools.com/tags/tag_button.asp" target="_blank" rel="noopener noreferrer">botón</a> <em>msj</em></li>
+      </ol>
+      <p><b>Abre la consola</b> (<kbd>botón derecho del ratón - Inspeccionar</kbd>) para ver los mensajes</p>
+  </details>
+
+  <p><button class="my-1 cursor-pointer rounded-md border border-slate-400 bg-slate-200 px-4 py-1 text-sm" type="button" id="boton-mensaje" onclick="mostrarMensaje()" ><kbd>click</kbd> para ver el mensaje</button>
+      <button class="my-1 cursor-pointer rounded-md border border-slate-400 bg-slate-200 px-4 py-1 text-sm" type="button" onclick="recargar()">volver a jugar</button>
+  </p>
+  <hr>
+  <p><img id="galleta" src="../assets/galletas1-BIxVX2MR.png" alt="Galleta de la Suerte"></p>
+  <p id="mensaje"></p>
+
+  <script src="/src/js/fortuna.js"></script>
+
+
+  </body>
+</html>
